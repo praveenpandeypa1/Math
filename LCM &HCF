@@ -1,0 +1,9 @@
+LCM of x y z is the smallest or min no that divide the no completly x y z is lcm
+
+:the product of two co- prime no is there LCM eg: The product of two co prime no is 945 then thier LCM IS 945:
+:The LCM of two prime no so the lcm is also prime:
+
+** find the smallest no which is when dicisble by x y z leaves remaider same in each case: LCM(X,Y,Z)
+** find the lcm of a b c such that each leaves reaminedr same in each case LCM(X,Y,X)+R
+*** Find the lcm of three no such that each leeave remainder x, y ,z in each case: the LCM (A,B,C)-K WHERE K=X-A:
+
